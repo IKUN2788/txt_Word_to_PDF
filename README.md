@@ -1,3 +1,5 @@
+![Uploading image.png…]()
+
 # PyQt5 TXT & Word 转 PDF 转换器
 
 这是一个使用 Python 和 PyQt5 构建的桌面应用程序，允许用户将文本文件 (.txt) 和 Word 文档 (.doc, .docx) 转换为 PDF 格式，同时保持原始排版。
